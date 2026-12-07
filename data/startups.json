@@ -1,0 +1,1282 @@
+[
+  {
+    "name": "Razorpay",
+    "domain": "razorpay.com",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Late stage",
+    "about": "Payments and banking stack for Indian businesses.",
+    "tags": [
+      "payments",
+      "fintech",
+      "backend",
+      "apis",
+      "b2b"
+    ],
+    "why": "Payments infra at huge scale, strong backend culture. Closest to my payment-risk-engine project.",
+    "founders": [
+      {
+        "name": "Harshil Mathur",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Roorkee"
+        ],
+        "companies": [
+          "Schlumberger"
+        ]
+      },
+      {
+        "name": "Shashank Kumar",
+        "role": "Co-founder & MD",
+        "education": [
+          "IIT Roorkee"
+        ],
+        "companies": [
+          "Microsoft"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zerodha",
+    "domain": "zerodha.com",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Profitable, bootstrapped",
+    "about": "India's largest stock broker, known for a tiny tech team and open-source work.",
+    "tags": [
+      "fintech",
+      "trading",
+      "open source",
+      "backend",
+      "bootstrapped"
+    ],
+    "why": "Small team owning large systems, lots of open-source. Great place to learn frugal engineering.",
+    "founders": [
+      {
+        "name": "Nithin Kamath",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": []
+      },
+      {
+        "name": "Nikhil Kamath",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Juspay",
+    "domain": "juspay.in",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Late stage",
+    "about": "Payment orchestration; helped build UPI rails. Open-sourced Hyperswitch.",
+    "tags": [
+      "payments",
+      "fintech",
+      "upi",
+      "open source",
+      "backend",
+      "rust"
+    ],
+    "why": "UPI-scale payments plus serious open source (Hyperswitch). Fits my payments interest.",
+    "founders": [
+      {
+        "name": "Vimal Kumar",
+        "role": "Founder & CEO",
+        "education": [
+          "College of Engineering Guindy"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Sheetal Lalwani",
+        "role": "Co-founder & COO",
+        "education": [
+          "Purdue University"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "CRED",
+    "domain": "cred.club",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Late stage",
+    "about": "Rewards and payments for credit-card holders.",
+    "tags": [
+      "fintech",
+      "consumer",
+      "payments",
+      "design"
+    ],
+    "why": "Very high design and product bar on a consumer fintech app.",
+    "founders": [
+      {
+        "name": "Kunal Shah",
+        "role": "Founder & CEO",
+        "education": [
+          "Wilson College, Mumbai"
+        ],
+        "companies": [
+          "FreeCharge"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Groww",
+    "domain": "groww.in",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Public",
+    "about": "Investing app for stocks and mutual funds.",
+    "tags": [
+      "fintech",
+      "investing",
+      "consumer",
+      "backend"
+    ],
+    "why": "Consumer fintech that scaled fast with a product-led team.",
+    "founders": [
+      {
+        "name": "Lalit Keshre",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Flipkart"
+        ]
+      },
+      {
+        "name": "Harsh Jain",
+        "role": "Co-founder & COO",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "Flipkart"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "smallcase",
+    "domain": "smallcase.com",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "about": "Platform for model portfolios of stocks and ETFs.",
+    "tags": [
+      "fintech",
+      "investing",
+      "apis",
+      "b2b"
+    ],
+    "why": "Fintech APIs used by many brokers; good mix of B2B and consumer.",
+    "founders": [
+      {
+        "name": "Vasanth Kamath",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Slice",
+    "domain": "sliceit.com",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "about": "Consumer payments and banking for young Indians.",
+    "tags": [
+      "fintech",
+      "consumer",
+      "payments"
+    ],
+    "why": "Young user base and fast product cycles.",
+    "founders": [
+      {
+        "name": "Rajan Bajaj",
+        "role": "Founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "PhonePe",
+    "domain": "phonepe.com",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Late stage",
+    "about": "UPI payments app and financial services platform.",
+    "tags": [
+      "fintech",
+      "upi",
+      "payments",
+      "scale",
+      "backend"
+    ],
+    "why": "Largest UPI app, real distributed systems problems.",
+    "founders": [
+      {
+        "name": "Sameer Nigam",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ]
+      },
+      {
+        "name": "Rahul Chari",
+        "role": "Co-founder & CTO",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Khatabook",
+    "domain": "khatabook.com",
+    "city": "Bengaluru",
+    "sector": "Fintech / SaaS",
+    "stage": "Growth",
+    "about": "Digital ledger and business tools for small merchants.",
+    "tags": [
+      "fintech",
+      "smb",
+      "saas",
+      "bharat"
+    ],
+    "why": "Builds for kirana shops and SMBs, same users as my marketplace idea.",
+    "founders": [
+      {
+        "name": "Ravish Naresh",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Postman",
+    "domain": "postman.com",
+    "city": "Bengaluru",
+    "sector": "Developer tools",
+    "stage": "Late stage",
+    "about": "API platform used by millions of developers.",
+    "tags": [
+      "devtools",
+      "apis",
+      "saas",
+      "backend"
+    ],
+    "why": "I use it every day for backend work. Indian devtool that won globally.",
+    "founders": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "Co-founder & CEO",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Yahoo"
+        ]
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "Co-founder & CTO",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": [
+          "Yahoo"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "BrowserStack",
+    "domain": "browserstack.com",
+    "city": "Mumbai",
+    "sector": "Developer tools",
+    "stage": "Late stage",
+    "about": "Cloud testing on real browsers and devices.",
+    "tags": [
+      "devtools",
+      "testing",
+      "saas",
+      "selenium"
+    ],
+    "why": "Testing infra that every web team uses; bootstrapped for years before raising.",
+    "founders": [
+      {
+        "name": "Ritesh Arora",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Nakul Aggarwal",
+        "role": "Co-founder & CTO",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Hasura",
+    "domain": "hasura.io",
+    "city": "Bengaluru",
+    "sector": "Developer tools",
+    "stage": "Growth",
+    "about": "Instant GraphQL and data APIs over databases.",
+    "tags": [
+      "devtools",
+      "graphql",
+      "apis",
+      "open source",
+      "backend"
+    ],
+    "why": "Open-source data APIs; very backend heavy.",
+    "founders": [
+      {
+        "name": "Tanmai Gopal",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Madras"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Rajoshi Ghosh",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Composio",
+    "domain": "composio.dev",
+    "city": "Bengaluru",
+    "sector": "AI / Developer tools",
+    "stage": "Early",
+    "about": "Tool and integration layer for AI agents.",
+    "tags": [
+      "ai",
+      "agents",
+      "devtools",
+      "llm",
+      "mcp"
+    ],
+    "why": "AI agents + tool use, exactly what I studied for the Claude certification.",
+    "founders": [
+      {
+        "name": "Karan Vaidya",
+        "role": "Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Soham Ganatra",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Emergent",
+    "domain": "emergent.sh",
+    "city": "Bengaluru / SF",
+    "sector": "AI",
+    "stage": "Growth",
+    "about": "AI app builder that turns prompts into working software.",
+    "tags": [
+      "ai",
+      "agents",
+      "llm",
+      "devtools",
+      "coding agents"
+    ],
+    "why": "Agentic coding at the frontier. Fast-growing, hiring in India.",
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Co-founder & CEO",
+        "education": [
+          "MNNIT Allahabad",
+          "Columbia University"
+        ],
+        "companies": [
+          "Dunzo",
+          "Google"
+        ]
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Co-founder & CTO",
+        "education": [],
+        "companies": [
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sarvam AI",
+    "domain": "sarvam.ai",
+    "city": "Bengaluru",
+    "sector": "AI",
+    "stage": "Growth",
+    "about": "Full-stack generative AI for Indian languages.",
+    "tags": [
+      "ai",
+      "llm",
+      "indic",
+      "research"
+    ],
+    "why": "Building foundation models for Indian languages.",
+    "founders": [
+      {
+        "name": "Vivek Raghavan",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [
+          "Aadhaar (UIDAI)"
+        ]
+      },
+      {
+        "name": "Pratyush Kumar",
+        "role": "Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Microsoft Research",
+          "IBM Research"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Krutrim",
+    "domain": "olakrutrim.com",
+    "city": "Bengaluru",
+    "sector": "AI",
+    "stage": "Growth",
+    "about": "Indian AI models and cloud from the Ola group.",
+    "tags": [
+      "ai",
+      "llm",
+      "cloud",
+      "indic"
+    ],
+    "why": "AI + cloud infra built in India.",
+    "founders": [
+      {
+        "name": "Bhavish Aggarwal",
+        "role": "Founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": [
+          "Microsoft Research",
+          "Ola"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Atlan",
+    "domain": "atlan.com",
+    "city": "Bengaluru / NY",
+    "sector": "Data / SaaS",
+    "stage": "Late stage",
+    "about": "Active metadata and data catalog for modern data teams.",
+    "tags": [
+      "saas",
+      "data",
+      "b2b",
+      "backend"
+    ],
+    "why": "Global B2B SaaS built from India with a remote-friendly culture.",
+    "founders": [
+      {
+        "name": "Prukalpa Sankar",
+        "role": "Co-founder",
+        "education": [
+          "Nanyang Technological University"
+        ],
+        "companies": [
+          "SocialCops"
+        ]
+      },
+      {
+        "name": "Varun Banka",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [
+          "SocialCops"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Freshworks",
+    "domain": "freshworks.com",
+    "city": "Chennai",
+    "sector": "SaaS",
+    "stage": "Public",
+    "about": "Customer service and CRM software for businesses.",
+    "tags": [
+      "saas",
+      "b2b",
+      "crm"
+    ],
+    "why": "The Chennai SaaS story that inspired many founders.",
+    "founders": [
+      {
+        "name": "Girish Mathrubootham",
+        "role": "Founder",
+        "education": [],
+        "companies": [
+          "Zoho"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Yellow.ai",
+    "domain": "yellow.ai",
+    "city": "Bengaluru",
+    "sector": "AI / SaaS",
+    "stage": "Growth",
+    "about": "Conversational AI agents for customer support.",
+    "tags": [
+      "ai",
+      "agents",
+      "saas",
+      "support"
+    ],
+    "why": "AI support agents, same space as my Razorpay hackathon support-agent project.",
+    "founders": [
+      {
+        "name": "Raghu Ravinutala",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Apna",
+    "domain": "apna.co",
+    "city": "Bengaluru",
+    "sector": "Hiring / Careers",
+    "stage": "Late stage",
+    "about": "Jobs and professional networking for India's workforce.",
+    "tags": [
+      "hiring",
+      "careers",
+      "consumer",
+      "bharat"
+    ],
+    "why": "Career-tech at India scale, close to what Proofr does.",
+    "founders": [
+      {
+        "name": "Nirmit Parikh",
+        "role": "Founder & CEO",
+        "education": [
+          "Nirma Institute of Technology",
+          "Stanford GSB"
+        ],
+        "companies": [
+          "Apple",
+          "Intel"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Scaler",
+    "domain": "scaler.com",
+    "city": "Bengaluru",
+    "sector": "Edtech",
+    "stage": "Growth",
+    "about": "Tech upskilling programs and Scaler School of Technology.",
+    "tags": [
+      "edtech",
+      "careers",
+      "dsa",
+      "backend"
+    ],
+    "why": "Teaches the DSA/backend I prep with; InterviewBit helped me a lot.",
+    "founders": [
+      {
+        "name": "Anshuman Singh",
+        "role": "Co-founder",
+        "education": [
+          "IIIT Hyderabad"
+        ],
+        "companies": [
+          "Facebook"
+        ]
+      },
+      {
+        "name": "Abhimanyu Saxena",
+        "role": "Co-founder",
+        "education": [
+          "IIIT Hyderabad"
+        ],
+        "companies": [
+          "Fab.com"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Unacademy",
+    "domain": "unacademy.com",
+    "city": "Bengaluru",
+    "sector": "Edtech",
+    "stage": "Late stage",
+    "about": "Online learning for competitive exams like GATE, UPSC and JEE.",
+    "tags": [
+      "edtech",
+      "gate",
+      "consumer",
+      "rajasthan"
+    ],
+    "why": "I'm preparing for GATE; co-founder Roman Saini is from Rajasthan.",
+    "founders": [
+      {
+        "name": "Gaurav Munjal",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "companies": []
+      },
+      {
+        "name": "Roman Saini",
+        "role": "Co-founder",
+        "education": [
+          "AIIMS Delhi"
+        ],
+        "companies": [
+          "IAS"
+        ],
+        "hometown": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Physics Wallah",
+    "domain": "pw.live",
+    "city": "Noida",
+    "sector": "Edtech",
+    "stage": "Public",
+    "about": "Affordable test-prep for JEE, NEET and GATE.",
+    "tags": [
+      "edtech",
+      "gate",
+      "bharat",
+      "consumer"
+    ],
+    "why": "Affordable edtech for tier-2/3 students, PW also covers GATE.",
+    "founders": [
+      {
+        "name": "Alakh Pandey",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": []
+      },
+      {
+        "name": "Prateek Maheshwari",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "CarDekho",
+    "domain": "cardekho.com",
+    "city": "Jaipur / Gurugram",
+    "sector": "Auto-tech",
+    "stage": "Late stage",
+    "about": "Auto marketplace for buying and selling cars; started in Jaipur.",
+    "tags": [
+      "marketplace",
+      "auto",
+      "consumer",
+      "rajasthan"
+    ],
+    "why": "Started in Jaipur, my hometown. Large marketplace engineering.",
+    "founders": [
+      {
+        "name": "Amit Jain",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "Trilogy"
+        ],
+        "hometown": "Jaipur"
+      },
+      {
+        "name": "Anurag Jain",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [],
+        "hometown": "Jaipur"
+      }
+    ]
+  },
+  {
+    "name": "Meesho",
+    "domain": "meesho.com",
+    "city": "Bengaluru",
+    "sector": "E-commerce",
+    "stage": "Public",
+    "about": "Low-cost e-commerce marketplace for Bharat.",
+    "tags": [
+      "ecommerce",
+      "marketplace",
+      "bharat",
+      "scale"
+    ],
+    "why": "Builds for tier-2/3 India at very large scale.",
+    "founders": [
+      {
+        "name": "Vidit Aatrey",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "ITC",
+          "InMobi"
+        ]
+      },
+      {
+        "name": "Sanjeev Barnwal",
+        "role": "Co-founder & CTO",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Zepto",
+    "domain": "zeptonow.com",
+    "city": "Mumbai",
+    "sector": "Quick commerce",
+    "stage": "Late stage",
+    "about": "10-minute grocery delivery.",
+    "tags": [
+      "quick commerce",
+      "consumer",
+      "logistics",
+      "scale"
+    ],
+    "why": "Young founders, very high speed of execution.",
+    "founders": [
+      {
+        "name": "Aadit Palicha",
+        "role": "Co-founder & CEO",
+        "education": [
+          "Stanford (dropped out)"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Kaivalya Vohra",
+        "role": "Co-founder",
+        "education": [
+          "Stanford (dropped out)"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Blinkit",
+    "domain": "blinkit.com",
+    "city": "Gurugram",
+    "sector": "Quick commerce",
+    "stage": "Part of Eternal",
+    "about": "Quick commerce delivery, part of Eternal (Zomato).",
+    "tags": [
+      "quick commerce",
+      "consumer",
+      "logistics"
+    ],
+    "why": "Hard real-time logistics problems.",
+    "founders": [
+      {
+        "name": "Albinder Dhindsa",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "Zomato"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Swiggy",
+    "domain": "swiggy.com",
+    "city": "Bengaluru",
+    "sector": "Food delivery",
+    "stage": "Public",
+    "about": "Food and grocery delivery.",
+    "tags": [
+      "consumer",
+      "logistics",
+      "scale",
+      "backend"
+    ],
+    "why": "Large-scale backend and dispatch systems.",
+    "founders": [
+      {
+        "name": "Sriharsha Majety",
+        "role": "Co-founder & CEO",
+        "education": [
+          "BITS Pilani",
+          "IIM Calcutta"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Nandan Reddy",
+        "role": "Co-founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Zomato (Eternal)",
+    "domain": "zomato.com",
+    "city": "Gurugram",
+    "sector": "Food delivery",
+    "stage": "Public",
+    "about": "Food delivery and dining; parent Eternal also runs Blinkit.",
+    "tags": [
+      "consumer",
+      "logistics",
+      "scale"
+    ],
+    "why": "Founder-led consumer tech at scale.",
+    "founders": [
+      {
+        "name": "Deepinder Goyal",
+        "role": "Founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "companies": [
+          "Bain & Company"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Urban Company",
+    "domain": "urbancompany.com",
+    "city": "Gurugram",
+    "sector": "Services marketplace",
+    "stage": "Public",
+    "about": "Marketplace for home services like salon, cleaning and repairs.",
+    "tags": [
+      "marketplace",
+      "services",
+      "consumer"
+    ],
+    "why": "Service marketplace, the same model as my barber-shop queue app idea.",
+    "founders": [
+      {
+        "name": "Abhiraj Bhal",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kanpur",
+          "IIM Ahmedabad"
+        ],
+        "companies": [
+          "Boston Consulting Group"
+        ]
+      },
+      {
+        "name": "Varun Khaitan",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Raghav Chandra",
+        "role": "Co-founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Rapido",
+    "domain": "rapido.bike",
+    "city": "Bengaluru",
+    "sector": "Mobility",
+    "stage": "Late stage",
+    "about": "Bike taxis, autos and cabs.",
+    "tags": [
+      "mobility",
+      "marketplace",
+      "consumer",
+      "bharat"
+    ],
+    "why": "Marketplace + matching problems in tier-2 cities.",
+    "founders": [
+      {
+        "name": "Aravind Sanka",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Pavan Guntupalli",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [
+          "Samsung"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ather Energy",
+    "domain": "atherenergy.com",
+    "city": "Bengaluru",
+    "sector": "EV",
+    "stage": "Public",
+    "about": "Electric scooters and charging network.",
+    "tags": [
+      "ev",
+      "hardware",
+      "iot",
+      "deeptech"
+    ],
+    "why": "Software meets hardware; connected vehicles.",
+    "founders": [
+      {
+        "name": "Tarun Mehta",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Madras"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Swapnil Jain",
+        "role": "Co-founder & CTO",
+        "education": [
+          "IIT Madras"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Skyroot Aerospace",
+    "domain": "skyroot.in",
+    "city": "Hyderabad",
+    "sector": "Space tech",
+    "stage": "Growth",
+    "about": "Private launch vehicles (Vikram series).",
+    "tags": [
+      "deeptech",
+      "space",
+      "hardware"
+    ],
+    "why": "Deep tech built in India.",
+    "founders": [
+      {
+        "name": "Pawan Kumar Chandana",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": [
+          "ISRO"
+        ]
+      },
+      {
+        "name": "Naga Bharath Daka",
+        "role": "Co-founder & COO",
+        "education": [],
+        "companies": [
+          "ISRO"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cult.fit",
+    "domain": "cult.fit",
+    "city": "Bengaluru",
+    "sector": "Health & fitness",
+    "stage": "Late stage",
+    "about": "Gyms, group workouts and fitness app.",
+    "tags": [
+      "consumer",
+      "health",
+      "fitness"
+    ],
+    "why": "Online + offline consumer product.",
+    "founders": [
+      {
+        "name": "Mukesh Bansal",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "companies": [
+          "Myntra",
+          "Flipkart"
+        ]
+      },
+      {
+        "name": "Ankit Nagori",
+        "role": "Co-founder",
+        "education": [],
+        "companies": [
+          "Flipkart"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lenskart",
+    "domain": "lenskart.com",
+    "city": "Gurugram",
+    "sector": "Consumer / D2C",
+    "stage": "Public",
+    "about": "Eyewear brand with online and offline stores.",
+    "tags": [
+      "consumer",
+      "d2c",
+      "retail"
+    ],
+    "why": "Tech-led retail with its own manufacturing.",
+    "founders": [
+      {
+        "name": "Peyush Bansal",
+        "role": "Co-founder & CEO",
+        "education": [
+          "McGill University"
+        ],
+        "companies": [
+          "Microsoft"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ShareChat",
+    "domain": "sharechat.com",
+    "city": "Bengaluru",
+    "sector": "Social / Consumer",
+    "stage": "Late stage",
+    "about": "Regional-language social media (ShareChat, Moj).",
+    "tags": [
+      "consumer",
+      "social",
+      "indic",
+      "ml",
+      "recommendations"
+    ],
+    "why": "Recommendation systems for regional-language users.",
+    "founders": [
+      {
+        "name": "Ankush Sachdeva",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "companies": []
+      },
+      {
+        "name": "Farid Ahsan",
+        "role": "Co-founder",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Pocket FM",
+    "domain": "pocketfm.com",
+    "city": "Bengaluru",
+    "sector": "Consumer / Media",
+    "stage": "Late stage",
+    "about": "Audio series platform with AI-assisted content.",
+    "tags": [
+      "consumer",
+      "media",
+      "ai",
+      "audio"
+    ],
+    "why": "Uses GenAI heavily in content production.",
+    "founders": [
+      {
+        "name": "Rohan Nayak",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Jar",
+    "domain": "myjar.app",
+    "city": "Bengaluru",
+    "sector": "Fintech",
+    "stage": "Growth",
+    "about": "Daily savings in digital gold.",
+    "tags": [
+      "fintech",
+      "consumer",
+      "savings",
+      "bharat"
+    ],
+    "why": "Fintech for first-time savers in small towns.",
+    "founders": [
+      {
+        "name": "Misbah Ashraf",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "companies": []
+      },
+      {
+        "name": "Nishchay AG",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Dukaan",
+    "domain": "mydukaan.io",
+    "city": "Bengaluru",
+    "sector": "SaaS / E-commerce",
+    "stage": "Early",
+    "about": "Store builder for small sellers, plus AI support tools.",
+    "tags": [
+      "saas",
+      "smb",
+      "ecommerce",
+      "ai"
+    ],
+    "why": "Tiny team, ships fast, very public about AI-first ops.",
+    "founders": [
+      {
+        "name": "Suumit Shah",
+        "role": "Founder & CEO",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Ultrahuman",
+    "domain": "ultrahuman.com",
+    "city": "Bengaluru",
+    "sector": "Health tech",
+    "stage": "Growth",
+    "about": "Smart ring and metabolic health wearables.",
+    "tags": [
+      "health",
+      "hardware",
+      "consumer",
+      "data"
+    ],
+    "why": "Hardware + data product sold globally.",
+    "founders": [
+      {
+        "name": "Mohit Kumar",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "companies": []
+      }
+    ]
+  },
+  {
+    "name": "Licious",
+    "domain": "licious.in",
+    "city": "Bengaluru",
+    "sector": "Consumer / D2C",
+    "stage": "Late stage",
+    "about": "D2C fresh meat and seafood brand.",
+    "tags": [
+      "consumer",
+      "d2c",
+      "supply chain"
+    ],
+    "why": "Supply-chain heavy consumer brand.",
+    "founders": [
+      {
+        "name": "Abhay Hanjura",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      },
+      {
+        "name": "Vivek Gupta",
+        "role": "Co-founder",
+        "education": [],
+        "companies": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+Amit Kumar Saini
+Jaipur, Rajasthan | amitkumarsainig9@gmail.com | github.com/amitsaini1912
+
+Education
+B.E. Computer Science & Engineering, UIET Hoshiarpur, Panjab University | 2023 - 2027 | CGPA 8.62/10
+
+Experience
+Backend Developer Intern | Platinum Software | 2025
+- Built REST APIs in Node.js and Express with MySQL
+
+Projects
+Payment Risk Engine | Java, Spring Boot, Kafka, Redis
+- Scores card transactions for fraud risk in real time
+AI Support Agent | Python, Claude API, MCP
+- Support agent with tool use built for Razorpay AI hackathon
+
+Skills
+Java, Spring Boot, Node.js, Express, SQL, MySQL, Redis, Kafka, Docker, Git, Python, React, LLM, Claude, MCP, AI Agents, Tool Use
+
+Certifications
+Claude Certified Developer - Foundations, Anthropic, Dec 2026
+
+Interests
+Fintech, AI agents, open source

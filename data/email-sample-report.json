@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-12-06T08:35:27.173Z",
+  "smtp_probe": false,
+  "startups": 41,
+  "founders": 69,
+  "founder_status_counts": {
+    "unverified": 69
+  },
+  "mail_providers": {
+    "Google Workspace": 37,
+    "Microsoft 365": 2,
+    "Security gateway": 2
+  },
+  "domains": [
+    {
+      "startup": "Razorpay",
+      "domain": "razorpay.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Zerodha",
+      "domain": "zerodha.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Juspay",
+      "domain": "juspay.in",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "CRED",
+      "domain": "cred.club",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Groww",
+      "domain": "groww.in",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "smallcase",
+      "domain": "smallcase.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Slice",
+      "domain": "sliceit.com",
+      "provider": "Microsoft 365",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "PhonePe",
+      "domain": "phonepe.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Khatabook",
+      "domain": "khatabook.com",
+      "provider": "Security gateway",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Postman",
+      "domain": "postman.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "BrowserStack",
+      "domain": "browserstack.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Hasura",
+      "domain": "hasura.io",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Composio",
+      "domain": "composio.dev",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Emergent",
+      "domain": "emergent.sh",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Sarvam AI",
+      "domain": "sarvam.ai",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Krutrim",
+      "domain": "olakrutrim.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Atlan",
+      "domain": "atlan.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Freshworks",
+      "domain": "freshworks.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Yellow.ai",
+      "domain": "yellow.ai",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Apna",
+      "domain": "apna.co",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Scaler",
+      "domain": "scaler.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Unacademy",
+      "domain": "unacademy.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Physics Wallah",
+      "domain": "pw.live",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "CarDekho",
+      "domain": "cardekho.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Meesho",
+      "domain": "meesho.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Zepto",
+      "domain": "zeptonow.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Blinkit",
+      "domain": "blinkit.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Swiggy",
+      "domain": "swiggy.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Zomato (Eternal)",
+      "domain": "zomato.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Urban Company",
+      "domain": "urbancompany.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 3
+    },
+    {
+      "startup": "Rapido",
+      "domain": "rapido.bike",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Ather Energy",
+      "domain": "atherenergy.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Skyroot Aerospace",
+      "domain": "skyroot.in",
+      "provider": "Microsoft 365",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Cult.fit",
+      "domain": "cult.fit",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Lenskart",
+      "domain": "lenskart.com",
+      "provider": "Security gateway",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "ShareChat",
+      "domain": "sharechat.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Pocket FM",
+      "domain": "pocketfm.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Jar",
+      "domain": "myjar.app",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    },
+    {
+      "startup": "Dukaan",
+      "domain": "mydukaan.io",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Ultrahuman",
+      "domain": "ultrahuman.com",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 1
+    },
+    {
+      "startup": "Licious",
+      "domain": "licious.in",
+      "provider": "Google Workspace",
+      "status": "unverified",
+      "founders": 2
+    }
+  ]
+}
